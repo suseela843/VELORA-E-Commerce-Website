@@ -1,0 +1,269 @@
+
+
+.checkout-container {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #F8F3ED;
+  color: #4A3026;
+}
+
+/* Page Heading */
+
+.checkout-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #4A3026;
+  margin-bottom: 35px;
+  letter-spacing: 0.5px;
+}
+
+/* Checkout Cards */
+
+.checkout-card {
+  background-color: #FFFCF8;
+  border: 1px solid #E6D6C8;
+  border-radius: 14px;
+  padding: 28px;
+  height: 100%;
+  box-shadow: 0 5px 18px rgba(74, 48, 38, 0.06);
+}
+
+.checkout-card h4 {
+  color: #4A3026;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* Product Image */
+
+.checkout-product-image {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  background-color: #F1E6DA;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+/* Product Details */
+
+.checkout-card h5 {
+  color: #4A3026;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.checkout-card p {
+  color: #796254;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.checkout-card hr {
+  border: 0;
+  border-top: 1px solid #E6D6C8;
+  margin: 22px 0;
+}
+
+/* Form Labels */
+
+.checkout-card label {
+  display: block;
+  color: #4A3026;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.checkout-card .form-control {
+  background-color: #FFFCF8;
+  color: #4A3026;
+  border: 1px solid #D8C3B2;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.checkout-card .form-control::placeholder {
+  color: #B09A88;
+}
+
+.checkout-card .form-control:focus {
+  background-color: #FFFFFF;
+  border-color: #6B4533;
+  box-shadow: 0 0 0 3px rgba(107, 69, 51, 0.12);
+  outline: none;
+}
+
+/* Order Total */
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #4A3026;
+  font-size: 21px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* Place Order Button */
+
+.place-order-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background-color: #4A3026;
+  color: #FFF9F3;
+  border: 1px solid #4A3026;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.place-order-btn:hover {
+  background-color: #6B4533;
+  border-color: #6B4533;
+  color: #FFFFFF;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .checkout-container {
+    margin: 25px auto;
+    padding: 15px;
+  }
+
+  .checkout-title {
+    font-size: 26px;
+    margin-bottom: 25px;
+  }
+
+  .checkout-card {
+    padding: 20px;
+  }
+
+  .checkout-product-image {
+    height: 230px;
+  }
+
+  .checkout-total {
+    font-size: 18px;
+  }
+}
+/* Warm Ivory + Chocolate */
+
+.order-success-page {
+  min-height: 75vh;
+  background-color: #F8F3ED;
+  padding: 50px 15px;
+  color: #4A3026;
+}
+
+/* Main Heading */
+
+.order-success-page h2 {
+  color: #4A3026;
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Success Message */
+
+.order-success-page > p {
+  color: #796254;
+  font-size: 15px;
+  margin-top: 15px;
+}
+
+/* Order Details Card */
+
+.order-success-page .card {
+  max-width: 400px;
+  background-color: #FFFCF8;
+  border: 1px solid #E6D6C8;
+  border-radius: 14px;
+  padding: 25px !important;
+  box-shadow: 0 6px 20px rgba(74, 48, 38, 0.08);
+  color: #4A3026;
+}
+
+/* Product Name */
+
+.order-success-page .card h5:first-child {
+  color: #4A3026;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Product Details */
+
+.order-success-page .card p {
+  color: #796254;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Total Amount */
+
+.order-success-page .card h5:last-child {
+  color: #4A3026;
+  font-size: 21px;
+  font-weight: 600;
+  border-top: 1px solid #E6D6C8;
+  padding-top: 18px;
+  margin-top: 18px;
+}
+
+/* Continue Shopping Button */
+
+.order-success-page .btn-dark {
+  background-color: #4A3026;
+  border: 1px solid #4A3026;
+  color: #FFF9F3;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.order-success-page .btn-dark:hover {
+  background-color: #6B4533;
+  border-color: #6B4533;
+  color: #FFFFFF;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+  .order-success-page {
+    padding: 30px 15px;
+  }
+
+  .order-success-page h2 {
+    font-size: 25px;
+  }
+
+  .order-success-page .card {
+    padding: 20px !important;
+  }
+
+  .order-success-page .card h5:last-child {
+    font-size: 19px;
+  }
+}

@@ -1,0 +1,2945 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "title": "Floral Midi Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Floral Midi Dress in ivory — a versatile style selected for the VELORA collection.",
+      "price": 2850,
+      "originalPrice": 3170,
+      "discount": 10,
+      "color": "Ivory",
+      "availableColors": [
+        "Ivory",
+        "Sage Green",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 19,
+      "rating": 4.0,
+      "reviews": 34,
+      "image": "/src/assets/dress/dress1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1002,
+      "title": "Classic Shirt Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Classic Shirt Dress in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 3000,
+      "originalPrice": 4290,
+      "discount": 30,
+      "color": "Chocolate",
+      "availableColors": [
+        "Chocolate",
+        "Sky Blue",
+        "Maroon"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 7,
+      "rating": 3.8,
+      "reviews": 63,
+      "image": "/src/assets/dress/dress2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1003,
+      "title": "Satin Evening Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Satin Evening Dress in black — a versatile style selected for the VELORA collection.",
+      "price": 1550,
+      "originalPrice": 2210,
+      "discount": 30,
+      "color": "Black",
+      "availableColors": [
+        "Sky Blue",
+        "Ivory",
+        "Rust"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 17,
+      "rating": 4.6,
+      "reviews": 187,
+      "image": "/src/assets/dress/dress3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1004,
+      "title": "Cotton A-Line Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Cotton A-Line Dress in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 2550,
+      "originalPrice": 3400,
+      "discount": 25,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Navy Blue",
+        "Lavender",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 22,
+      "rating": 4.7,
+      "reviews": 9,
+      "image": "/src/assets/dress/dress4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1005,
+      "title": "Printed Maxi Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Printed Maxi Dress in sage green — a versatile style selected for the VELORA collection.",
+      "price": 3250,
+      "originalPrice": 3820,
+      "discount": 15,
+      "color": "Sage Green",
+      "availableColors": [
+        "Beige",
+        "Maroon",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 22,
+      "rating": 4.0,
+      "reviews": 203,
+      "image": "/src/assets/dress/dress5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1006,
+      "title": "Pleated Mini Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Pleated Mini Dress in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 1900,
+      "originalPrice": 2110,
+      "discount": 10,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Chocolate",
+        "Maroon",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 27,
+      "rating": 4.7,
+      "reviews": 162,
+      "image": "/src/assets/dress/dress6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1007,
+      "title": "Wrap Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Wrap Dress in maroon — a versatile style selected for the VELORA collection.",
+      "price": 1650,
+      "originalPrice": 1830,
+      "discount": 10,
+      "color": "Maroon",
+      "availableColors": [
+        "Beige",
+        "Lavender",
+        "Rust"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 12,
+      "rating": 4.9,
+      "reviews": 104,
+      "image": "/src/assets/dress/dress7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1008,
+      "title": "Fit & Flare Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Fit & Flare Dress in lavender — a versatile style selected for the VELORA collection.",
+      "price": 1100,
+      "originalPrice": 1570,
+      "discount": 30,
+      "color": "Lavender",
+      "availableColors": [
+        "Sage Green",
+        "Olive",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 28,
+      "rating": 4.4,
+      "reviews": 188,
+      "image": "/src/assets/dress/dress8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1009,
+      "title": "Ruffle Hem Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Ruffle Hem Dress in rust — a versatile style selected for the VELORA collection.",
+      "price": 1050,
+      "originalPrice": 1170,
+      "discount": 10,
+      "color": "Rust",
+      "availableColors": [
+        "Olive",
+        "Navy Blue",
+        "Sage Green"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 10,
+      "rating": 4.7,
+      "reviews": 229,
+      "image": "/src/assets/dress/dress9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1010,
+      "title": "Linen Summer Dress",
+      "category": "Dress",
+      "brand": "VELORA",
+      "description": "Linen Summer Dress in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 1150,
+      "originalPrice": 1530,
+      "discount": 25,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Sage Green",
+        "Lavender",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 15,
+      "rating": 4.2,
+      "reviews": 61,
+      "image": "/src/assets/dress/dress10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1011,
+      "title": "Straight Cotton Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Straight Cotton Kurti in olive — a versatile style selected for the VELORA collection.",
+      "price": 1400,
+      "originalPrice": 1560,
+      "discount": 10,
+      "color": "Olive",
+      "availableColors": [
+        "Sky Blue",
+        "Olive",
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 39,
+      "rating": 4.6,
+      "reviews": 49,
+      "image": "/src/assets/kurtiImg/kurti1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1012,
+      "title": "Printed Anarkali Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Printed Anarkali Kurti in beige — a versatile style selected for the VELORA collection.",
+      "price": 2000,
+      "originalPrice": 2670,
+      "discount": 25,
+      "color": "Beige",
+      "availableColors": [
+        "Sage Green",
+        "Olive",
+        "Rust"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 19,
+      "rating": 4.6,
+      "reviews": 223,
+      "image": "/src/assets/kurtiImg/kurti2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1013,
+      "title": "A-Line Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "A-Line Kurti in ivory — a versatile style selected for the VELORA collection.",
+      "price": 700,
+      "originalPrice": 820,
+      "discount": 15,
+      "color": "Ivory",
+      "availableColors": [
+        "Ivory",
+        "Blush Pink",
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 22,
+      "rating": 3.9,
+      "reviews": 153,
+      "image": "/src/assets/kurtiImg/kurti3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1014,
+      "title": "Embroidered Festive Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Embroidered Festive Kurti in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 1550,
+      "originalPrice": 1820,
+      "discount": 15,
+      "color": "Chocolate",
+      "availableColors": [
+        "Olive",
+        "Lavender",
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 34,
+      "rating": 4.0,
+      "reviews": 43,
+      "image": "/src/assets/kurtiImg/kurti4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1015,
+      "title": "Rayon Daily Wear Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Rayon Daily Wear Kurti in black — a versatile style selected for the VELORA collection.",
+      "price": 1300,
+      "originalPrice": 1860,
+      "discount": 30,
+      "color": "Black",
+      "availableColors": [
+        "Rust",
+        "Sage Green",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 32,
+      "rating": 4.8,
+      "reviews": 110,
+      "image": "/src/assets/kurtiImg/kurti5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1016,
+      "title": "Short Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Short Kurti in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 1700,
+      "originalPrice": 2000,
+      "discount": 15,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Black",
+        "Rust",
+        "Lavender"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 10,
+      "rating": 4.6,
+      "reviews": 228,
+      "image": "/src/assets/kurtiImg/kurti6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1017,
+      "title": "Floral Panelled Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Floral Panelled Kurti in sage green — a versatile style selected for the VELORA collection.",
+      "price": 900,
+      "originalPrice": 1060,
+      "discount": 15,
+      "color": "Sage Green",
+      "availableColors": [
+        "Olive",
+        "Black",
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 9,
+      "rating": 4.2,
+      "reviews": 160,
+      "image": "/src/assets/kurtiImg/kurti7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1018,
+      "title": "Chikankari Style Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Chikankari Style Kurti in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 2000,
+      "originalPrice": 2860,
+      "discount": 30,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Sage Green",
+        "Rust",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 12,
+      "rating": 4.5,
+      "reviews": 145,
+      "image": "/src/assets/kurtiImg/kurti8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1019,
+      "title": "Indigo Block Print Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Indigo Block Print Kurti in maroon — a versatile style selected for the VELORA collection.",
+      "price": 1400,
+      "originalPrice": 1750,
+      "discount": 20,
+      "color": "Maroon",
+      "availableColors": [
+        "Chocolate",
+        "Sage Green",
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 15,
+      "rating": 4.3,
+      "reviews": 192,
+      "image": "/src/assets/kurtiImg/kurti9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1020,
+      "title": "Collar Detail Kurti",
+      "category": "Kurti",
+      "brand": "VELORA",
+      "description": "Collar Detail Kurti in lavender — a versatile style selected for the VELORA collection.",
+      "price": 1350,
+      "originalPrice": 1930,
+      "discount": 30,
+      "color": "Lavender",
+      "availableColors": [
+        "Black",
+        "Rust",
+        "Chocolate"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 24,
+      "rating": 4.7,
+      "reviews": 137,
+      "image": "/src/assets/kurtiImg/kurti10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1021,
+      "title": "Soft Silk Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Soft Silk Saree in rust — a versatile style selected for the VELORA collection.",
+      "price": 5100,
+      "originalPrice": 6000,
+      "discount": 15,
+      "color": "Rust",
+      "availableColors": [
+        "Black",
+        "Blush Pink",
+        "Beige"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 39,
+      "rating": 4.8,
+      "reviews": 143,
+      "image": "/src/assets/sareeImg/saree1.webp",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1022,
+      "title": "Cotton Handloom Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Cotton Handloom Saree in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 1250,
+      "originalPrice": 1790,
+      "discount": 30,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Blush Pink",
+        "Lavender",
+        "Ivory"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 12,
+      "rating": 4.8,
+      "reviews": 232,
+      "image": "/src/assets/sareeImg/saree2.webp",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1023,
+      "title": "Printed Georgette Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Printed Georgette Saree in olive — a versatile style selected for the VELORA collection.",
+      "price": 3200,
+      "originalPrice": 3760,
+      "discount": 15,
+      "color": "Olive",
+      "availableColors": [
+        "Ivory",
+        "Navy Blue",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 10,
+      "rating": 3.9,
+      "reviews": 132,
+      "image": "/src/assets/sareeImg/saree3.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1024,
+      "title": "Chiffon Party Wear Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Chiffon Party Wear Saree in beige — a versatile style selected for the VELORA collection.",
+      "price": 1650,
+      "originalPrice": 2360,
+      "discount": 30,
+      "color": "Beige",
+      "availableColors": [
+        "Black",
+        "Beige",
+        "Lavender"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 40,
+      "rating": 4.0,
+      "reviews": 143,
+      "image": "/src/assets/sareeImg/saree4.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1025,
+      "title": "Kanjivaram Style Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Kanjivaram Style Saree in ivory — a versatile style selected for the VELORA collection.",
+      "price": 5100,
+      "originalPrice": 6800,
+      "discount": 25,
+      "color": "Ivory",
+      "availableColors": [
+        "Navy Blue",
+        "Rust",
+        "Beige"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 24,
+      "rating": 4.2,
+      "reviews": 179,
+      "image": "/src/assets/sareeImg/saree5.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1026,
+      "title": "Organza Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Organza Saree in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 5400,
+      "originalPrice": 6750,
+      "discount": 20,
+      "color": "Chocolate",
+      "availableColors": [
+        "Lavender",
+        "Rust",
+        "Beige"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 12,
+      "rating": 4.1,
+      "reviews": 24,
+      "image": "/src/assets/sareeImg/saree6.webp",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1027,
+      "title": "Linen Blend Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Linen Blend Saree in black — a versatile style selected for the VELORA collection.",
+      "price": 3400,
+      "originalPrice": 3780,
+      "discount": 10,
+      "color": "Black",
+      "availableColors": [
+        "Sky Blue",
+        "Rust",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 19,
+      "rating": 3.8,
+      "reviews": 189,
+      "image": "/src/assets/sareeImg/saree7.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1028,
+      "title": "Floral Chiffon Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Floral Chiffon Saree in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 5250,
+      "originalPrice": 5830,
+      "discount": 10,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Navy Blue",
+        "Chocolate",
+        "Ivory"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 26,
+      "rating": 3.9,
+      "reviews": 68,
+      "image": "/src/assets/sareeImg/saree8.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1029,
+      "title": "Woven Festive Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Woven Festive Saree in sage green — a versatile style selected for the VELORA collection.",
+      "price": 3000,
+      "originalPrice": 4000,
+      "discount": 25,
+      "color": "Sage Green",
+      "availableColors": [
+        "Navy Blue",
+        "Rust",
+        "Black"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 35,
+      "rating": 4.1,
+      "reviews": 129,
+      "image": "/src/assets/sareeImg/saree9.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1030,
+      "title": "Classic Border Saree",
+      "category": "Saree",
+      "brand": "VELORA",
+      "description": "Classic Border Saree in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 3850,
+      "originalPrice": 4530,
+      "discount": 15,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Chocolate",
+        "Beige",
+        "Maroon"
+      ],
+      "sizes": [
+        "Free Size"
+      ],
+      "stock": 27,
+      "rating": 4.3,
+      "reviews": 127,
+      "image": "/src/assets/sareeImg/saree10.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1031,
+      "title": "Ribbed Everyday Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Ribbed Everyday Top in maroon — a versatile style selected for the VELORA collection.",
+      "price": 1600,
+      "originalPrice": 1780,
+      "discount": 10,
+      "color": "Maroon",
+      "availableColors": [
+        "Olive",
+        "Beige",
+        "Chocolate"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 8,
+      "rating": 4.2,
+      "reviews": 94,
+      "image": "/src/assets/topImg/top1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1032,
+      "title": "Puff Sleeve Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Puff Sleeve Top in lavender — a versatile style selected for the VELORA collection.",
+      "price": 1700,
+      "originalPrice": 1890,
+      "discount": 10,
+      "color": "Lavender",
+      "availableColors": [
+        "Navy Blue",
+        "Beige",
+        "Olive"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 39,
+      "rating": 4.3,
+      "reviews": 116,
+      "image": "/src/assets/topImg/top2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1033,
+      "title": "Linen Button Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Linen Button Top in rust — a versatile style selected for the VELORA collection.",
+      "price": 700,
+      "originalPrice": 880,
+      "discount": 20,
+      "color": "Rust",
+      "availableColors": [
+        "Lavender",
+        "Navy Blue",
+        "Chocolate"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 33,
+      "rating": 4.7,
+      "reviews": 227,
+      "image": "/src/assets/topImg/top3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1034,
+      "title": "Square Neck Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Square Neck Top in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 1300,
+      "originalPrice": 1440,
+      "discount": 10,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Ivory",
+        "Olive",
+        "Rust"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "rating": 4.9,
+      "reviews": 200,
+      "image": "/src/assets/topImg/top4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1035,
+      "title": "Printed Peplum Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Printed Peplum Top in olive — a versatile style selected for the VELORA collection.",
+      "price": 800,
+      "originalPrice": 940,
+      "discount": 15,
+      "color": "Olive",
+      "availableColors": [
+        "Maroon",
+        "Lavender",
+        "Olive"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 18,
+      "rating": 4.8,
+      "reviews": 239,
+      "image": "/src/assets/topImg/top5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1036,
+      "title": "Sleeveless Casual Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Sleeveless Casual Top in beige — a versatile style selected for the VELORA collection.",
+      "price": 500,
+      "originalPrice": 590,
+      "discount": 15,
+      "color": "Beige",
+      "availableColors": [
+        "Maroon",
+        "Ivory",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 21,
+      "rating": 4.8,
+      "reviews": 208,
+      "image": "/src/assets/topImg/top6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1037,
+      "title": "Tie-Up Front Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Tie-Up Front Top in ivory — a versatile style selected for the VELORA collection.",
+      "price": 1150,
+      "originalPrice": 1440,
+      "discount": 20,
+      "color": "Ivory",
+      "availableColors": [
+        "Maroon",
+        "Rust",
+        "Lavender"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 14,
+      "rating": 4.0,
+      "reviews": 63,
+      "image": "/src/assets/topImg/top7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1038,
+      "title": "Cotton Tunic Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Cotton Tunic Top in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 500,
+      "originalPrice": 710,
+      "discount": 30,
+      "color": "Chocolate",
+      "availableColors": [
+        "Beige",
+        "Rust",
+        "Ivory"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 25,
+      "rating": 3.9,
+      "reviews": 157,
+      "image": "/src/assets/topImg/top8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1039,
+      "title": "Textured Blouse Top",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Textured Blouse Top in black — a versatile style selected for the VELORA collection.",
+      "price": 1200,
+      "originalPrice": 1710,
+      "discount": 30,
+      "color": "Black",
+      "availableColors": [
+        "Rust",
+        "Black",
+        "Ivory"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 37,
+      "rating": 3.9,
+      "reviews": 55,
+      "image": "/src/assets/topImg/top9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1040,
+      "title": "Relaxed Fit Shirt",
+      "category": "Top",
+      "brand": "VELORA",
+      "description": "Relaxed Fit Shirt in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 550,
+      "originalPrice": 790,
+      "discount": 30,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Chocolate",
+        "Olive",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 30,
+      "rating": 3.9,
+      "reviews": 235,
+      "image": "/src/assets/topImg/top10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1041,
+      "title": "Embroidered Anarkali Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Embroidered Anarkali Gown in sage green — a versatile style selected for the VELORA collection.",
+      "price": 5350,
+      "originalPrice": 6290,
+      "discount": 15,
+      "color": "Sage Green",
+      "availableColors": [
+        "Sky Blue",
+        "Beige",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 10,
+      "rating": 4.3,
+      "reviews": 157,
+      "image": "/src/assets/gownImg/gown1.webp",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1042,
+      "title": "Satin Party Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Satin Party Gown in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 5350,
+      "originalPrice": 7640,
+      "discount": 30,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Blush Pink",
+        "Sage Green",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 25,
+      "rating": 4.1,
+      "reviews": 109,
+      "image": "/src/assets/gownImg/gown2.webp",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1043,
+      "title": "Floral Maxi Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Floral Maxi Gown in maroon — a versatile style selected for the VELORA collection.",
+      "price": 2550,
+      "originalPrice": 3190,
+      "discount": 20,
+      "color": "Maroon",
+      "availableColors": [
+        "Lavender",
+        "Blush Pink",
+        "Chocolate"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 5,
+      "rating": 4.3,
+      "reviews": 152,
+      "image": "/src/assets/gownImg/gown3.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1044,
+      "title": "Tiered Evening Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Tiered Evening Gown in lavender — a versatile style selected for the VELORA collection.",
+      "price": 2350,
+      "originalPrice": 2610,
+      "discount": 10,
+      "color": "Lavender",
+      "availableColors": [
+        "Rust",
+        "Navy Blue",
+        "Beige"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 21,
+      "rating": 3.9,
+      "reviews": 97,
+      "image": "/src/assets/gownImg/gown4.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1045,
+      "title": "Chiffon Floor Length Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Chiffon Floor Length Gown in rust — a versatile style selected for the VELORA collection.",
+      "price": 2150,
+      "originalPrice": 2530,
+      "discount": 15,
+      "color": "Rust",
+      "availableColors": [
+        "Blush Pink",
+        "Sage Green",
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 33,
+      "rating": 4.7,
+      "reviews": 188,
+      "image": "/src/assets/gownImg/gown5.webp",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1046,
+      "title": "Cape Style Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Cape Style Gown in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 3650,
+      "originalPrice": 5210,
+      "discount": 30,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Olive",
+        "Rust",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 40,
+      "rating": 4.1,
+      "reviews": 177,
+      "image": "/src/assets/gownImg/gown6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1047,
+      "title": "Pleated Occasion Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Pleated Occasion Gown in olive — a versatile style selected for the VELORA collection.",
+      "price": 2400,
+      "originalPrice": 2820,
+      "discount": 15,
+      "color": "Olive",
+      "availableColors": [
+        "Sage Green",
+        "Chocolate",
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 40,
+      "rating": 4.0,
+      "reviews": 80,
+      "image": "/src/assets/gownImg/gown7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1048,
+      "title": "Sequin Detail Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Sequin Detail Gown in beige — a versatile style selected for the VELORA collection.",
+      "price": 5600,
+      "originalPrice": 6590,
+      "discount": 15,
+      "color": "Beige",
+      "availableColors": [
+        "Beige",
+        "Blush Pink",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 21,
+      "rating": 4.4,
+      "reviews": 72,
+      "image": "/src/assets/gownImg/gown8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1049,
+      "title": "Empire Waist Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Empire Waist Gown in ivory — a versatile style selected for the VELORA collection.",
+      "price": 2050,
+      "originalPrice": 2280,
+      "discount": 10,
+      "color": "Ivory",
+      "availableColors": [
+        "Olive",
+        "Maroon",
+        "Sage Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 7,
+      "rating": 3.8,
+      "reviews": 205,
+      "image": "/src/assets/gownImg/gown9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1050,
+      "title": "Classic A-Line Gown",
+      "category": "Gown",
+      "brand": "VELORA",
+      "description": "Classic A-Line Gown in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 2550,
+      "originalPrice": 3190,
+      "discount": 20,
+      "color": "Chocolate",
+      "availableColors": [
+        "Black",
+        "Lavender",
+        "Rust"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 32,
+      "rating": 4.4,
+      "reviews": 36,
+      "image": "/src/assets/gownImg/gown10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1051,
+      "title": "Pleated Midi Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Pleated Midi Skirt in black — a versatile style selected for the VELORA collection.",
+      "price": 850,
+      "originalPrice": 1000,
+      "discount": 15,
+      "color": "Black",
+      "availableColors": [
+        "Rust",
+        "Ivory",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 40,
+      "rating": 4.0,
+      "reviews": 40,
+      "image": "/src/assets/skirtImg/skirt1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1052,
+      "title": "Floral A-Line Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Floral A-Line Skirt in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 750,
+      "originalPrice": 940,
+      "discount": 20,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Blush Pink",
+        "Ivory",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 18,
+      "rating": 4.6,
+      "reviews": 178,
+      "image": "/src/assets/skirtImg/skirt2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1053,
+      "title": "Denim Mini Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Denim Mini Skirt in sage green — a versatile style selected for the VELORA collection.",
+      "price": 950,
+      "originalPrice": 1190,
+      "discount": 20,
+      "color": "Sage Green",
+      "availableColors": [
+        "Rust",
+        "Maroon",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 14,
+      "rating": 4.8,
+      "reviews": 68,
+      "image": "/src/assets/skirtImg/skirt3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1054,
+      "title": "Satin Bias Cut Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Satin Bias Cut Skirt in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 1150,
+      "originalPrice": 1350,
+      "discount": 15,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Maroon",
+        "Ivory",
+        "Black"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 26,
+      "rating": 4.7,
+      "reviews": 113,
+      "image": "/src/assets/skirtImg/skirt4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1055,
+      "title": "Printed Maxi Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Printed Maxi Skirt in maroon — a versatile style selected for the VELORA collection.",
+      "price": 1400,
+      "originalPrice": 1750,
+      "discount": 20,
+      "color": "Maroon",
+      "availableColors": [
+        "Black",
+        "Chocolate",
+        "Maroon"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 7,
+      "rating": 4.7,
+      "reviews": 64,
+      "image": "/src/assets/skirtImg/skirt5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1056,
+      "title": "Cotton Wrap Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Cotton Wrap Skirt in lavender — a versatile style selected for the VELORA collection.",
+      "price": 1250,
+      "originalPrice": 1670,
+      "discount": 25,
+      "color": "Lavender",
+      "availableColors": [
+        "Blush Pink",
+        "Sage Green",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 19,
+      "rating": 3.8,
+      "reviews": 57,
+      "image": "/src/assets/skirtImg/skirt6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1057,
+      "title": "Tiered Midi Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Tiered Midi Skirt in rust — a versatile style selected for the VELORA collection.",
+      "price": 1900,
+      "originalPrice": 2380,
+      "discount": 20,
+      "color": "Rust",
+      "availableColors": [
+        "Sage Green",
+        "Chocolate",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 27,
+      "rating": 4.5,
+      "reviews": 110,
+      "image": "/src/assets/skirtImg/skirt7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1058,
+      "title": "High Waist Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "High Waist Skirt in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 2350,
+      "originalPrice": 2940,
+      "discount": 20,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Ivory",
+        "Chocolate",
+        "Sage Green"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 16,
+      "rating": 4.4,
+      "reviews": 75,
+      "image": "/src/assets/skirtImg/skirt8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1059,
+      "title": "Linen Blend Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Linen Blend Skirt in olive — a versatile style selected for the VELORA collection.",
+      "price": 750,
+      "originalPrice": 830,
+      "discount": 10,
+      "color": "Olive",
+      "availableColors": [
+        "Sky Blue",
+        "Maroon",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 25,
+      "rating": 4.3,
+      "reviews": 138,
+      "image": "/src/assets/skirtImg/skirt9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1060,
+      "title": "Ruffle Hem Skirt",
+      "category": "Skirt",
+      "brand": "VELORA",
+      "description": "Ruffle Hem Skirt in beige — a versatile style selected for the VELORA collection.",
+      "price": 1000,
+      "originalPrice": 1330,
+      "discount": 25,
+      "color": "Beige",
+      "availableColors": [
+        "Sky Blue",
+        "Navy Blue",
+        "Sage Green"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 7,
+      "rating": 4.6,
+      "reviews": 8,
+      "image": "/src/assets/skirtImg/skirt10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1061,
+      "title": "Straight Fit Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Straight Fit Jeans in ivory — a versatile style selected for the VELORA collection.",
+      "price": 2600,
+      "originalPrice": 3710,
+      "discount": 30,
+      "color": "Ivory",
+      "availableColors": [
+        "Olive",
+        "Beige",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 28,
+      "rating": 4.3,
+      "reviews": 178,
+      "image": "/src/assets/jeansImg/jeans1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1062,
+      "title": "Wide Leg Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Wide Leg Jeans in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 2000,
+      "originalPrice": 2860,
+      "discount": 30,
+      "color": "Chocolate",
+      "availableColors": [
+        "Blush Pink",
+        "Olive",
+        "Chocolate"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 24,
+      "rating": 4.4,
+      "reviews": 178,
+      "image": "/src/assets/jeansImg/jeans2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1063,
+      "title": "High Rise Skinny Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "High Rise Skinny Jeans in black — a versatile style selected for the VELORA collection.",
+      "price": 2250,
+      "originalPrice": 2810,
+      "discount": 20,
+      "color": "Black",
+      "availableColors": [
+        "Maroon",
+        "Sage Green",
+        "Rust"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 13,
+      "rating": 4.0,
+      "reviews": 178,
+      "image": "/src/assets/jeansImg/jeans3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1064,
+      "title": "Relaxed Fit Denim",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Relaxed Fit Denim in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 2150,
+      "originalPrice": 2530,
+      "discount": 15,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Sky Blue",
+        "Beige",
+        "Sage Green"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 30,
+      "rating": 4.4,
+      "reviews": 8,
+      "image": "/src/assets/jeansImg/jeans4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1065,
+      "title": "Bootcut Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Bootcut Jeans in sage green — a versatile style selected for the VELORA collection.",
+      "price": 1900,
+      "originalPrice": 2380,
+      "discount": 20,
+      "color": "Sage Green",
+      "availableColors": [
+        "Navy Blue",
+        "Maroon",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 25,
+      "rating": 4.3,
+      "reviews": 121,
+      "image": "/src/assets/jeansImg/jeans5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1066,
+      "title": "Mom Fit Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Mom Fit Jeans in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 1600,
+      "originalPrice": 2290,
+      "discount": 30,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Lavender",
+        "Black",
+        "Chocolate"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 23,
+      "rating": 4.4,
+      "reviews": 170,
+      "image": "/src/assets/jeansImg/jeans6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1067,
+      "title": "Flared Denim Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Flared Denim Jeans in maroon — a versatile style selected for the VELORA collection.",
+      "price": 2900,
+      "originalPrice": 3620,
+      "discount": 20,
+      "color": "Maroon",
+      "availableColors": [
+        "Chocolate",
+        "Navy Blue",
+        "Sage Green"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 19,
+      "rating": 4.7,
+      "reviews": 45,
+      "image": "/src/assets/jeansImg/jeans7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1068,
+      "title": "Classic Blue Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Classic Blue Jeans in lavender — a versatile style selected for the VELORA collection.",
+      "price": 1000,
+      "originalPrice": 1110,
+      "discount": 10,
+      "color": "Lavender",
+      "availableColors": [
+        "Navy Blue",
+        "Lavender",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 9,
+      "rating": 4.3,
+      "reviews": 234,
+      "image": "/src/assets/jeansImg/jeans8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1069,
+      "title": "Black Straight Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Black Straight Jeans in rust — a versatile style selected for the VELORA collection.",
+      "price": 2950,
+      "originalPrice": 4210,
+      "discount": 30,
+      "color": "Rust",
+      "availableColors": [
+        "Navy Blue",
+        "Maroon",
+        "Lavender"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 30,
+      "rating": 4.1,
+      "reviews": 175,
+      "image": "/src/assets/jeansImg/jeans9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1070,
+      "title": "Cropped Wide Leg Jeans",
+      "category": "Jeans",
+      "brand": "VELORA",
+      "description": "Cropped Wide Leg Jeans in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 950,
+      "originalPrice": 1060,
+      "discount": 10,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Maroon",
+        "Navy Blue",
+        "Black"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "stock": 38,
+      "rating": 4.3,
+      "reviews": 150,
+      "image": "/src/assets/jeansImg/jeans10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1071,
+      "title": "Linen Co-ord Set",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Linen Co-ord Set in olive — a versatile style selected for the VELORA collection.",
+      "price": 1900,
+      "originalPrice": 2110,
+      "discount": 10,
+      "color": "Olive",
+      "availableColors": [
+        "Lavender",
+        "Black",
+        "Beige"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 38,
+      "rating": 4.9,
+      "reviews": 160,
+      "image": "/src/assets/co-ord set/co1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1072,
+      "title": "Printed Shirt Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Printed Shirt Co-ord in beige — a versatile style selected for the VELORA collection.",
+      "price": 2150,
+      "originalPrice": 2870,
+      "discount": 25,
+      "color": "Beige",
+      "availableColors": [
+        "Sky Blue",
+        "Rust",
+        "Maroon"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 40,
+      "rating": 4.3,
+      "reviews": 48,
+      "image": "/src/assets/co-ord set/co2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1073,
+      "title": "Cotton Lounge Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Cotton Lounge Co-ord in ivory — a versatile style selected for the VELORA collection.",
+      "price": 3500,
+      "originalPrice": 4670,
+      "discount": 25,
+      "color": "Ivory",
+      "availableColors": [
+        "Lavender",
+        "Sage Green",
+        "Navy Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 22,
+      "rating": 4.6,
+      "reviews": 141,
+      "image": "/src/assets/co-ord set/co3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1074,
+      "title": "Elegant Trouser Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Elegant Trouser Co-ord in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 2700,
+      "originalPrice": 3180,
+      "discount": 15,
+      "color": "Chocolate",
+      "availableColors": [
+        "Sage Green",
+        "Lavender",
+        "Chocolate"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 23,
+      "rating": 4.1,
+      "reviews": 93,
+      "image": "/src/assets/co-ord set/co4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1075,
+      "title": "Floral Two-Piece Set",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Floral Two-Piece Set in black — a versatile style selected for the VELORA collection.",
+      "price": 2150,
+      "originalPrice": 3070,
+      "discount": 30,
+      "color": "Black",
+      "availableColors": [
+        "Chocolate",
+        "Black",
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 19,
+      "rating": 4.2,
+      "reviews": 47,
+      "image": "/src/assets/co-ord set/co5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1076,
+      "title": "Textured Casual Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Textured Casual Co-ord in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 3400,
+      "originalPrice": 4000,
+      "discount": 15,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Chocolate",
+        "Maroon",
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 26,
+      "rating": 4.4,
+      "reviews": 114,
+      "image": "/src/assets/co-ord set/co6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1077,
+      "title": "Short Sleeve Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Short Sleeve Co-ord in sage green — a versatile style selected for the VELORA collection.",
+      "price": 1300,
+      "originalPrice": 1530,
+      "discount": 15,
+      "color": "Sage Green",
+      "availableColors": [
+        "Maroon",
+        "Beige",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 6,
+      "rating": 4.7,
+      "reviews": 203,
+      "image": "/src/assets/co-ord set/co7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1078,
+      "title": "Relaxed Fit Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Relaxed Fit Co-ord in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 2950,
+      "originalPrice": 3930,
+      "discount": 25,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Lavender",
+        "Ivory",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 24,
+      "rating": 4.6,
+      "reviews": 226,
+      "image": "/src/assets/co-ord set/co8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1079,
+      "title": "Festive Co-ord Set",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Festive Co-ord Set in maroon — a versatile style selected for the VELORA collection.",
+      "price": 3800,
+      "originalPrice": 5070,
+      "discount": 25,
+      "color": "Maroon",
+      "availableColors": [
+        "Rust",
+        "Beige",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 19,
+      "rating": 4.3,
+      "reviews": 77,
+      "image": "/src/assets/co-ord set/co9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1080,
+      "title": "Minimal Chic Co-ord",
+      "category": "Co-ord Set",
+      "brand": "VELORA",
+      "description": "Minimal Chic Co-ord in lavender — a versatile style selected for the VELORA collection.",
+      "price": 2500,
+      "originalPrice": 3330,
+      "discount": 25,
+      "color": "Lavender",
+      "availableColors": [
+        "Ivory",
+        "Maroon",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 30,
+      "rating": 4.6,
+      "reviews": 223,
+      "image": "/src/assets/co-ord set/co10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1081,
+      "title": "Printed Kurti Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Printed Kurti Palazzo Set in rust — a versatile style selected for the VELORA collection.",
+      "price": 3900,
+      "originalPrice": 4590,
+      "discount": 15,
+      "color": "Rust",
+      "availableColors": [
+        "Sky Blue",
+        "Rust",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 30,
+      "rating": 4.5,
+      "reviews": 177,
+      "image": "/src/assets/palazzo/pala1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1082,
+      "title": "Cotton Straight Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Cotton Straight Palazzo Set in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 1100,
+      "originalPrice": 1220,
+      "discount": 10,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Olive",
+        "Maroon",
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 34,
+      "rating": 4.0,
+      "reviews": 74,
+      "image": "/src/assets/palazzo/pala2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1083,
+      "title": "Festive Embroidered Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Festive Embroidered Set in olive — a versatile style selected for the VELORA collection.",
+      "price": 3350,
+      "originalPrice": 4190,
+      "discount": 20,
+      "color": "Olive",
+      "availableColors": [
+        "Navy Blue",
+        "Lavender",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 26,
+      "rating": 4.6,
+      "reviews": 105,
+      "image": "/src/assets/palazzo/pala3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1084,
+      "title": "Anarkali Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Anarkali Palazzo Set in beige — a versatile style selected for the VELORA collection.",
+      "price": 2700,
+      "originalPrice": 3600,
+      "discount": 25,
+      "color": "Beige",
+      "availableColors": [
+        "Sage Green",
+        "Chocolate",
+        "Lavender"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 6,
+      "rating": 4.6,
+      "reviews": 21,
+      "image": "/src/assets/palazzo/pala4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1085,
+      "title": "Floral Palazzo Suit",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Floral Palazzo Suit in ivory — a versatile style selected for the VELORA collection.",
+      "price": 3150,
+      "originalPrice": 3710,
+      "discount": 15,
+      "color": "Ivory",
+      "availableColors": [
+        "Olive",
+        "Chocolate",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 6,
+      "rating": 4.8,
+      "reviews": 59,
+      "image": "/src/assets/palazzo/pala5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1086,
+      "title": "Rayon Daily Wear Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Rayon Daily Wear Set in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 1050,
+      "originalPrice": 1500,
+      "discount": 30,
+      "color": "Chocolate",
+      "availableColors": [
+        "Black",
+        "Navy Blue",
+        "Beige"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 35,
+      "rating": 4.5,
+      "reviews": 152,
+      "image": "/src/assets/palazzo/pala6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1087,
+      "title": "Straight Cut Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Straight Cut Palazzo Set in black — a versatile style selected for the VELORA collection.",
+      "price": 2300,
+      "originalPrice": 3070,
+      "discount": 25,
+      "color": "Black",
+      "availableColors": [
+        "Beige",
+        "Sage Green",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 15,
+      "rating": 4.5,
+      "reviews": 199,
+      "image": "/src/assets/palazzo/pala7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1088,
+      "title": "Chanderi Style Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Chanderi Style Palazzo Set in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 1650,
+      "originalPrice": 1940,
+      "discount": 15,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Sage Green",
+        "Chocolate",
+        "Sky Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 6,
+      "rating": 4.8,
+      "reviews": 155,
+      "image": "/src/assets/palazzo/pala8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1089,
+      "title": "Minimal Workwear Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Minimal Workwear Set in sage green — a versatile style selected for the VELORA collection.",
+      "price": 3350,
+      "originalPrice": 4470,
+      "discount": 25,
+      "color": "Sage Green",
+      "availableColors": [
+        "Beige",
+        "Navy Blue",
+        "Chocolate"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 20,
+      "rating": 3.9,
+      "reviews": 205,
+      "image": "/src/assets/palazzo/pala9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1090,
+      "title": "Three-Piece Palazzo Set",
+      "category": "Palazzo Set",
+      "brand": "VELORA",
+      "description": "Three-Piece Palazzo Set in blush pink — a versatile style selected for the VELORA collection.",
+      "price": 2850,
+      "originalPrice": 4070,
+      "discount": 30,
+      "color": "Blush Pink",
+      "availableColors": [
+        "Chocolate",
+        "Sky Blue",
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "stock": 27,
+      "rating": 4.4,
+      "reviews": 177,
+      "image": "/src/assets/palazzo/pala10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1091,
+      "title": "Sleeveless Wide Leg Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Sleeveless Wide Leg Jumpsuit in maroon — a versatile style selected for the VELORA collection.",
+      "price": 2200,
+      "originalPrice": 2440,
+      "discount": 10,
+      "color": "Maroon",
+      "availableColors": [
+        "Rust",
+        "Olive",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "rating": 4.7,
+      "reviews": 218,
+      "image": "/src/assets/jumpsuit/jump1.jpg",
+      "isFeatured": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 1092,
+      "title": "Belted Shirt Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Belted Shirt Jumpsuit in lavender — a versatile style selected for the VELORA collection.",
+      "price": 2600,
+      "originalPrice": 2890,
+      "discount": 10,
+      "color": "Lavender",
+      "availableColors": [
+        "Maroon",
+        "Blush Pink",
+        "Lavender"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 14,
+      "rating": 4.3,
+      "reviews": 195,
+      "image": "/src/assets/jumpsuit/jump2.jpg",
+      "isFeatured": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 1093,
+      "title": "Printed Casual Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Printed Casual Jumpsuit in rust — a versatile style selected for the VELORA collection.",
+      "price": 2700,
+      "originalPrice": 3380,
+      "discount": 20,
+      "color": "Rust",
+      "availableColors": [
+        "Sky Blue",
+        "Rust",
+        "Lavender"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 34,
+      "rating": 4.3,
+      "reviews": 195,
+      "image": "/src/assets/jumpsuit/jump3.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1094,
+      "title": "Linen Utility Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Linen Utility Jumpsuit in sky blue — a versatile style selected for the VELORA collection.",
+      "price": 2900,
+      "originalPrice": 3620,
+      "discount": 20,
+      "color": "Sky Blue",
+      "availableColors": [
+        "Blush Pink",
+        "Navy Blue",
+        "Chocolate"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 22,
+      "rating": 4.8,
+      "reviews": 70,
+      "image": "/src/assets/jumpsuit/jump4.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1095,
+      "title": "Wrap Front Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Wrap Front Jumpsuit in olive — a versatile style selected for the VELORA collection.",
+      "price": 3450,
+      "originalPrice": 4600,
+      "discount": 25,
+      "color": "Olive",
+      "availableColors": [
+        "Sky Blue",
+        "Beige",
+        "Maroon"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 26,
+      "rating": 3.8,
+      "reviews": 225,
+      "image": "/src/assets/jumpsuit/jump5.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1096,
+      "title": "Pleated Evening Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Pleated Evening Jumpsuit in beige — a versatile style selected for the VELORA collection.",
+      "price": 2050,
+      "originalPrice": 2410,
+      "discount": 15,
+      "color": "Beige",
+      "availableColors": [
+        "Lavender",
+        "Navy Blue",
+        "Blush Pink"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 21,
+      "rating": 4.2,
+      "reviews": 233,
+      "image": "/src/assets/jumpsuit/jump6.jpg",
+      "isFeatured": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 1097,
+      "title": "Denim Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Denim Jumpsuit in ivory — a versatile style selected for the VELORA collection.",
+      "price": 2950,
+      "originalPrice": 3690,
+      "discount": 20,
+      "color": "Ivory",
+      "availableColors": [
+        "Rust",
+        "Ivory",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 17,
+      "rating": 3.9,
+      "reviews": 192,
+      "image": "/src/assets/jumpsuit/jump7.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1098,
+      "title": "Floral Summer Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Floral Summer Jumpsuit in chocolate — a versatile style selected for the VELORA collection.",
+      "price": 2350,
+      "originalPrice": 3130,
+      "discount": 25,
+      "color": "Chocolate",
+      "availableColors": [
+        "Rust",
+        "Navy Blue",
+        "Lavender"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 36,
+      "rating": 4.3,
+      "reviews": 12,
+      "image": "/src/assets/jumpsuit/jump8.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1099,
+      "title": "Tailored Workwear Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Tailored Workwear Jumpsuit in black — a versatile style selected for the VELORA collection.",
+      "price": 1300,
+      "originalPrice": 1620,
+      "discount": 20,
+      "color": "Black",
+      "availableColors": [
+        "Navy Blue",
+        "Maroon",
+        "Beige"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 24,
+      "rating": 4.5,
+      "reviews": 102,
+      "image": "/src/assets/jumpsuit/jump9.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 1100,
+      "title": "Relaxed Fit Jumpsuit",
+      "category": "Jumpsuit",
+      "brand": "VELORA",
+      "description": "Relaxed Fit Jumpsuit in navy blue — a versatile style selected for the VELORA collection.",
+      "price": 2550,
+      "originalPrice": 3640,
+      "discount": 30,
+      "color": "Navy Blue",
+      "availableColors": [
+        "Rust",
+        "Blush Pink",
+        "Maroon"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 40,
+      "rating": 4.2,
+      "reviews": 187,
+      "image": "/src/assets/jumpsuit/jump10.jpg",
+      "isFeatured": false,
+      "isNewArrival": false
+    }
+  ],
+  " categories": [
+    {
+      "id": 1,
+      "name": "Dresses",
+      "slug": "Dress",
+      "image": "/src/assets/dress/dress5.jpg",
+      "description": "Discover elegant dresses"
+    },
+    {
+      "id": 2,
+      "name": "Top",
+      "slug": "Top",
+      "image": "/src/assets/topImg/top5.jpg",
+      "description": "Everyday styles, made special"
+    },
+    {
+      "id": 3,
+      "name": "Kurti",
+      "slug": "Kurti",
+      "image": "/src/assets/kurtiImg/kurti5.jpg",
+      "description": "Traditional meets modern"
+    },
+    {
+      "id": 4,
+      "name": "Saree",
+      "slug": "Saree",
+      "image": "/src/assets/sareeImg/saree5.webp",
+      "description": "Celebrate timeless elegance"
+    },
+    {
+      "id": 5,
+      "name": "Gown",
+      "slug": "Gown",
+      "image": "/src/assets/gownImg/gown5.webp",
+      "description": "Style your everyday look"
+    },
+    {
+      "id": 6,
+      "name": "Co-ord Set",
+      "slug": "Co-ord Set",
+      "image": "/src/assets/co-ord set/co5.jpg",
+      "description": "Perfectly coordinated styles"
+    },
+    {
+      "id": 7,
+      "name": "Skirt",
+      "slug": "Skirt",
+      "image": "/src/assets/skirtImg/skirt5.jpg",
+      "description": "Perfectly coordinated styles"
+    },
+    {
+      "id": 8,
+      "name": "Jeans",
+      "slug": "Jeans",
+      "image": "/src/assets/jeansImg/jeans5.jpg",
+      "description": "Perfectly coordinated styles"
+    },
+    {
+      "id": 9,
+      "name": "Palazzo set",
+      "slug": "Palazzo set",
+      "image": "/src/assets/palazzo/pala5.jpg",
+      " description": "Perfectly coordinated styles"
+    },
+    {
+      "id": 10,
+      "name": "Jumpsuit",
+      "slug": "Jumpsuit",
+      "image": "/src/assets/jumpsuit/jump5.jpg",
+      "description": "Perfectly coordinated styles"
+    }
+  ]
+}

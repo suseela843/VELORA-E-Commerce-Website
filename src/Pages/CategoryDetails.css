@@ -1,0 +1,35 @@
+
+.shop-page {
+  background-color: #f8f3ed;
+  min-height: 100vh;
+  padding: 50px 0;
+}
+
+.shop-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.shop-heading h1 {
+  color: #493326;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  text-transform: capitalize;
+}
+
+.shop-heading p {
+  color: #806b5b;
+}
+
+.shop-message {
+  text-align: center;
+  padding: 60px 15px;
+  color: #493326;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .shop-heading h1 {
+    font-size: 28px;
+  }
+}

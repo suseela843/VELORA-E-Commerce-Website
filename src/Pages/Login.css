@@ -1,0 +1,158 @@
+
+.login-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #F8F1E8;
+}
+
+/* Login Box */
+
+.login-box {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  background: #FFFAF3;
+  border: 1px solid #E7D8C9;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(75, 48, 37, 0.08);
+}
+
+/* Brand */
+
+.login-brand {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #4B3025;
+  margin-bottom: 20px;
+}
+
+/* Heading */
+
+.login-box h2 {
+  text-align: center;
+  color: #4B3025;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #8B7568;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+
+.login-input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.login-input-group label {
+  color: #4B3025;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.login-input-group input {
+  width: 100%;
+  padding: 13px;
+  background: #FFFFFF;
+  color: #4B3025;
+  border: 1px solid #D9C6B5;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+
+.login-input-group input::placeholder {
+  color: #B5A093;
+}
+
+.login-input-group input:focus {
+  border-color: #79533E;
+  box-shadow: 0 0 0 3px rgba(121, 83, 62, 0.10);
+}
+
+/* Login Button */
+
+.login-submit-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #4B3025;
+  color: #FFFAF3;
+  border: 1px solid #4B3025;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-submit-btn:hover {
+  background: #79533E;
+  border-color: #79533E;
+}
+
+/* Error Message */
+
+.login-error {
+  color: #A33B2B;
+  background: #F8E8E2;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Register / Login Switch */
+
+.login-switch {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #8B7568;
+}
+
+.login-switch button {
+  background: transparent;
+  border: none;
+  color: #4B3025;
+  font-weight: 600;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.login-switch button:hover {
+  color: #79533E;
+  text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 25px 15px;
+  }
+
+  .login-box {
+    padding: 25px 20px;
+  }
+
+  .login-box h2 {
+    font-size: 23px;
+  }
+}
