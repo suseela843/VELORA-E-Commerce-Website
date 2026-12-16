@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { usecart } from "../context/Cartcontext"
 import { useNavigate, useParams } from "react-router-dom";
-import "./ProductDetails.css";
+import "./Productdetails.css";
 import { FaHeart, FaRegHeart } from "react-icons/fa";
 
 function Productdetails() {
