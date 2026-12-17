@@ -22,7 +22,7 @@ function Productdetails() {
     const [selectedImage, setSelectedImage] = useState("");
 
     useEffect(() => {
-        fetch(`http://localhost:4000/products/${id}`)
+        fetch(`https://velora-e-commerce-website.onrender.com/products/${id}`)
             .then(res => res.json())
             .then(data => {
                 setProduct(data);

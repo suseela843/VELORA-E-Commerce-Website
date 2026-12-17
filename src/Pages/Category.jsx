@@ -5,7 +5,7 @@ import "./Category.css";
 function Category() {
  const [products, Setproducts] = useState([])
   useEffect(() => {
-        fetch("http://localhost:4000/ categories")
+        fetch("https://velora-e-commerce-website.onrender.com/ categories")
             .then(response => response.json())
             .then((data) => {
                 Setproducts(data)

@@ -10,7 +10,7 @@ function CategoryDetails() {
     const [loading, setLoading] = useState(true);
     const { category } = useParams()
     useEffect(() => {
-        fetch("http://localhost:4000/products")
+        fetch("https://velora-e-commerce-website.onrender.com/products")
             .then((response) => {
                 if (!response.ok) {
                     throw new Error("Failed to fetch products");

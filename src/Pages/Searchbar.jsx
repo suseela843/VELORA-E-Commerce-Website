@@ -6,7 +6,7 @@ function Searchbar() {
     const [newproduct, setnewproduct] = useState([])
     const [searchitem, Setsearchitem] = useState("")
     useEffect(() => {
-        fetch("http://localhost:4000/products")
+        fetch("https://velora-e-commerce-website.onrender.com/products")
             .then(response => response.json())
             .then((data) => {
                 Setproducts(data)
