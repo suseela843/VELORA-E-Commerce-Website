@@ -26,7 +26,7 @@
       "stock": 19,
       "rating": 4.0,
       "reviews": 34,
-      "image": "/src/assets/dress/dress1.jpg",
+      "image": "/public/images/dress/dress1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -56,7 +56,7 @@
       "stock": 7,
       "rating": 3.8,
       "reviews": 63,
-      "image": "/src/assets/dress/dress2.jpg",
+      "image": "/public/images/dress/dress2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -85,7 +85,7 @@
       "stock": 17,
       "rating": 4.6,
       "reviews": 187,
-      "image": "/src/assets/dress/dress3.jpg",
+      "image": "/public/images/dress/dress3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -115,7 +115,7 @@
       "stock": 22,
       "rating": 4.7,
       "reviews": 9,
-      "image": "/src/assets/dress/dress4.jpg",
+      "image": "/public/images/dress/dress4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -145,7 +145,7 @@
       "stock": 22,
       "rating": 4.0,
       "reviews": 203,
-      "image": "/src/assets/dress/dress5.jpg",
+      "image": "/public/images/dress/dress5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -175,7 +175,7 @@
       "stock": 27,
       "rating": 4.7,
       "reviews": 162,
-      "image": "/src/assets/dress/dress6.jpg",
+      "image": "/public/images/dress/dress6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -205,7 +205,7 @@
       "stock": 12,
       "rating": 4.9,
       "reviews": 104,
-      "image": "/src/assets/dress/dress7.jpg",
+      "image": "/public/images/dress/dress7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -235,7 +235,7 @@
       "stock": 28,
       "rating": 4.4,
       "reviews": 188,
-      "image": "/src/assets/dress/dress8.jpg",
+      "image": "/public/images/dress/dress8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -265,7 +265,7 @@
       "stock": 10,
       "rating": 4.7,
       "reviews": 229,
-      "image": "/src/assets/dress/dress9.jpg",
+      "image": "/public/images/dress/dress9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -295,7 +295,7 @@
       "stock": 15,
       "rating": 4.2,
       "reviews": 61,
-      "image": "/src/assets/dress/dress10.jpg",
+      "image": "/public/images/dress/dress10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -324,7 +324,7 @@
       "stock": 39,
       "rating": 4.6,
       "reviews": 49,
-      "image": "/src/assets/kurtiImg/kurti1.jpg",
+      "image": "/public/images/kurtiImg/kurti1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -353,7 +353,7 @@
       "stock": 19,
       "rating": 4.6,
       "reviews": 223,
-      "image": "/src/assets/kurtiImg/kurti2.jpg",
+      "image": "/public/images/kurtiImg/kurti2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -382,7 +382,7 @@
       "stock": 22,
       "rating": 3.9,
       "reviews": 153,
-      "image": "/src/assets/kurtiImg/kurti3.jpg",
+      "image": "/public/images/kurtiImg/kurti3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -411,7 +411,7 @@
       "stock": 34,
       "rating": 4.0,
       "reviews": 43,
-      "image": "/src/assets/kurtiImg/kurti4.jpg",
+      "image": "/public/images/kurtiImg/kurti4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -440,7 +440,7 @@
       "stock": 32,
       "rating": 4.8,
       "reviews": 110,
-      "image": "/src/assets/kurtiImg/kurti5.jpg",
+      "image": "/public/images/kurtiImg/kurti5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -469,7 +469,7 @@
       "stock": 10,
       "rating": 4.6,
       "reviews": 228,
-      "image": "/src/assets/kurtiImg/kurti6.jpg",
+      "image": "/public/images/kurtiImg/kurti6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -498,7 +498,7 @@
       "stock": 9,
       "rating": 4.2,
       "reviews": 160,
-      "image": "/src/assets/kurtiImg/kurti7.jpg",
+      "image": "/public/images/kurtiImg/kurti7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -527,7 +527,7 @@
       "stock": 12,
       "rating": 4.5,
       "reviews": 145,
-      "image": "/src/assets/kurtiImg/kurti8.jpg",
+      "image": "/public/images/kurtiImg/kurti8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -556,7 +556,7 @@
       "stock": 15,
       "rating": 4.3,
       "reviews": 192,
-      "image": "/src/assets/kurtiImg/kurti9.jpg",
+      "image": "/public/images/kurtiImg/kurti9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -585,7 +585,7 @@
       "stock": 24,
       "rating": 4.7,
       "reviews": 137,
-      "image": "/src/assets/kurtiImg/kurti10.jpg",
+      "image": "/public/images/kurtiImg/kurti10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -610,7 +610,7 @@
       "stock": 39,
       "rating": 4.8,
       "reviews": 143,
-      "image": "/src/assets/sareeImg/saree1.webp",
+      "image": "/public/images/sareeImg/saree1.webp",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -635,7 +635,7 @@
       "stock": 12,
       "rating": 4.8,
       "reviews": 232,
-      "image": "/src/assets/sareeImg/saree2.webp",
+      "image": "/public/images/sareeImg/saree2.webp",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -660,7 +660,7 @@
       "stock": 10,
       "rating": 3.9,
       "reviews": 132,
-      "image": "/src/assets/sareeImg/saree3.webp",
+      "image": "/public/images/sareeImg/saree3.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -685,7 +685,7 @@
       "stock": 40,
       "rating": 4.0,
       "reviews": 143,
-      "image": "/src/assets/sareeImg/saree4.webp",
+      "image": "/public/images/sareeImg/saree4.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -710,7 +710,7 @@
       "stock": 24,
       "rating": 4.2,
       "reviews": 179,
-      "image": "/src/assets/sareeImg/saree5.webp",
+      "image": "/public/images/sareeImg/saree5.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -735,7 +735,7 @@
       "stock": 12,
       "rating": 4.1,
       "reviews": 24,
-      "image": "/src/assets/sareeImg/saree6.webp",
+      "image": "/public/images/sareeImg/saree6.webp",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -760,7 +760,7 @@
       "stock": 19,
       "rating": 3.8,
       "reviews": 189,
-      "image": "/src/assets/sareeImg/saree7.webp",
+      "image": "/public/images/sareeImg/saree7.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -785,7 +785,7 @@
       "stock": 26,
       "rating": 3.9,
       "reviews": 68,
-      "image": "/src/assets/sareeImg/saree8.webp",
+      "image": "/public/images/sareeImg/saree8.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -810,7 +810,7 @@
       "stock": 35,
       "rating": 4.1,
       "reviews": 129,
-      "image": "/src/assets/sareeImg/saree9.webp",
+      "image": "/public/images/sareeImg/saree9.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -835,7 +835,7 @@
       "stock": 27,
       "rating": 4.3,
       "reviews": 127,
-      "image": "/src/assets/sareeImg/saree10.webp",
+      "image": "/public/images/sareeImg/saree10.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -864,7 +864,7 @@
       "stock": 8,
       "rating": 4.2,
       "reviews": 94,
-      "image": "/src/assets/topImg/top1.jpg",
+      "image": "/public/images/topImg/top1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -893,7 +893,7 @@
       "stock": 39,
       "rating": 4.3,
       "reviews": 116,
-      "image": "/src/assets/topImg/top2.jpg",
+      "image": "/public/images/topImg/top2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -922,7 +922,7 @@
       "stock": 33,
       "rating": 4.7,
       "reviews": 227,
-      "image": "/src/assets/topImg/top3.jpg",
+      "image": "/public/images/topImg/top3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -951,7 +951,7 @@
       "stock": 5,
       "rating": 4.9,
       "reviews": 200,
-      "image": "/src/assets/topImg/top4.jpg",
+      "image": "/public/images/topImg/top4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -980,7 +980,7 @@
       "stock": 18,
       "rating": 4.8,
       "reviews": 239,
-      "image": "/src/assets/topImg/top5.jpg",
+      "image": "/public/images/topImg/top5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1009,7 +1009,7 @@
       "stock": 21,
       "rating": 4.8,
       "reviews": 208,
-      "image": "/src/assets/topImg/top6.jpg",
+      "image": "/public/images/topImg/top6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -1038,7 +1038,7 @@
       "stock": 14,
       "rating": 4.0,
       "reviews": 63,
-      "image": "/src/assets/topImg/top7.jpg",
+      "image": "/public/images/topImg/top7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1067,7 +1067,7 @@
       "stock": 25,
       "rating": 3.9,
       "reviews": 157,
-      "image": "/src/assets/topImg/top8.jpg",
+      "image": "/public/images/topImg/top8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1096,7 +1096,7 @@
       "stock": 37,
       "rating": 3.9,
       "reviews": 55,
-      "image": "/src/assets/topImg/top9.jpg",
+      "image": "/public/images/topImg/top9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1125,7 +1125,7 @@
       "stock": 30,
       "rating": 3.9,
       "reviews": 235,
-      "image": "/src/assets/topImg/top10.jpg",
+      "image": "/public/images/topImg/top10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1154,7 +1154,7 @@
       "stock": 10,
       "rating": 4.3,
       "reviews": 157,
-      "image": "/src/assets/gownImg/gown1.webp",
+      "image": "/public/images/gownImg/gown1.webp",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -1183,7 +1183,7 @@
       "stock": 25,
       "rating": 4.1,
       "reviews": 109,
-      "image": "/src/assets/gownImg/gown2.webp",
+      "image": "/public/images/gownImg/gown2.webp",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -1212,7 +1212,7 @@
       "stock": 5,
       "rating": 4.3,
       "reviews": 152,
-      "image": "/src/assets/gownImg/gown3.webp",
+      "image": "/public/images/gownImg/gown3.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1241,7 +1241,7 @@
       "stock": 21,
       "rating": 3.9,
       "reviews": 97,
-      "image": "/src/assets/gownImg/gown4.webp",
+      "image": "/public/images/gownImg/gown4.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1270,7 +1270,7 @@
       "stock": 33,
       "rating": 4.7,
       "reviews": 188,
-      "image": "/src/assets/gownImg/gown5.webp",
+      "image": "/public/images/gownImg/gown5.webp",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1299,7 +1299,7 @@
       "stock": 40,
       "rating": 4.1,
       "reviews": 177,
-      "image": "/src/assets/gownImg/gown6.jpg",
+      "image": "/public/images/gownImg/gown6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -1328,7 +1328,7 @@
       "stock": 40,
       "rating": 4.0,
       "reviews": 80,
-      "image": "/src/assets/gownImg/gown7.jpg",
+      "image": "/public/images/gownImg/gown7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1357,7 +1357,7 @@
       "stock": 21,
       "rating": 4.4,
       "reviews": 72,
-      "image": "/src/assets/gownImg/gown8.jpg",
+      "image": "/public/images/gownImg/gown8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1386,7 +1386,7 @@
       "stock": 7,
       "rating": 3.8,
       "reviews": 205,
-      "image": "/src/assets/gownImg/gown9.jpg",
+      "image": "/public/images/gownImg/gown9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1415,7 +1415,7 @@
       "stock": 32,
       "rating": 4.4,
       "reviews": 36,
-      "image": "/src/assets/gownImg/gown10.jpg",
+      "image": "/public/images/gownImg/gown10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1444,7 +1444,7 @@
       "stock": 40,
       "rating": 4.0,
       "reviews": 40,
-      "image": "/src/assets/skirtImg/skirt1.jpg",
+      "image": "/public/images/skirtImg/skirt1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -1473,7 +1473,7 @@
       "stock": 18,
       "rating": 4.6,
       "reviews": 178,
-      "image": "/src/assets/skirtImg/skirt2.jpg",
+      "image": "/public/images/skirtImg/skirt2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -1502,7 +1502,7 @@
       "stock": 14,
       "rating": 4.8,
       "reviews": 68,
-      "image": "/src/assets/skirtImg/skirt3.jpg",
+      "image": "/public/images/skirtImg/skirt3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1531,7 +1531,7 @@
       "stock": 26,
       "rating": 4.7,
       "reviews": 113,
-      "image": "/src/assets/skirtImg/skirt4.jpg",
+      "image": "/public/images/skirtImg/skirt4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1560,7 +1560,7 @@
       "stock": 7,
       "rating": 4.7,
       "reviews": 64,
-      "image": "/src/assets/skirtImg/skirt5.jpg",
+      "image": "/public/images/skirtImg/skirt5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1589,7 +1589,7 @@
       "stock": 19,
       "rating": 3.8,
       "reviews": 57,
-      "image": "/src/assets/skirtImg/skirt6.jpg",
+      "image": "/public/images/skirtImg/skirt6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -1618,7 +1618,7 @@
       "stock": 27,
       "rating": 4.5,
       "reviews": 110,
-      "image": "/src/assets/skirtImg/skirt7.jpg",
+      "image": "/public/images/skirtImg/skirt7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1647,7 +1647,7 @@
       "stock": 16,
       "rating": 4.4,
       "reviews": 75,
-      "image": "/src/assets/skirtImg/skirt8.jpg",
+      "image": "/public/images/skirtImg/skirt8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1676,7 +1676,7 @@
       "stock": 25,
       "rating": 4.3,
       "reviews": 138,
-      "image": "/src/assets/skirtImg/skirt9.jpg",
+      "image": "/public/images/skirtImg/skirt9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1705,7 +1705,7 @@
       "stock": 7,
       "rating": 4.6,
       "reviews": 8,
-      "image": "/src/assets/skirtImg/skirt10.jpg",
+      "image": "/public/images/skirtImg/skirt10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1735,7 +1735,7 @@
       "stock": 28,
       "rating": 4.3,
       "reviews": 178,
-      "image": "/src/assets/jeansImg/jeans1.jpg",
+      "image": "/public/images/jeansImg/jeans1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -1765,7 +1765,7 @@
       "stock": 24,
       "rating": 4.4,
       "reviews": 178,
-      "image": "/src/assets/jeansImg/jeans2.jpg",
+      "image": "/public/images/jeansImg/jeans2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -1795,7 +1795,7 @@
       "stock": 13,
       "rating": 4.0,
       "reviews": 178,
-      "image": "/src/assets/jeansImg/jeans3.jpg",
+      "image": "/public/images/jeansImg/jeans3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1825,7 +1825,7 @@
       "stock": 30,
       "rating": 4.4,
       "reviews": 8,
-      "image": "/src/assets/jeansImg/jeans4.jpg",
+      "image": "/public/images/jeansImg/jeans4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1855,7 +1855,7 @@
       "stock": 25,
       "rating": 4.3,
       "reviews": 121,
-      "image": "/src/assets/jeansImg/jeans5.jpg",
+      "image": "/public/images/jeansImg/jeans5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1885,7 +1885,7 @@
       "stock": 23,
       "rating": 4.4,
       "reviews": 170,
-      "image": "/src/assets/jeansImg/jeans6.jpg",
+      "image": "/public/images/jeansImg/jeans6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -1915,7 +1915,7 @@
       "stock": 19,
       "rating": 4.7,
       "reviews": 45,
-      "image": "/src/assets/jeansImg/jeans7.jpg",
+      "image": "/public/images/jeansImg/jeans7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1945,7 +1945,7 @@
       "stock": 9,
       "rating": 4.3,
       "reviews": 234,
-      "image": "/src/assets/jeansImg/jeans8.jpg",
+      "image": "/public/images/jeansImg/jeans8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -1975,7 +1975,7 @@
       "stock": 30,
       "rating": 4.1,
       "reviews": 175,
-      "image": "/src/assets/jeansImg/jeans9.jpg",
+      "image": "/public/images/jeansImg/jeans9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2005,7 +2005,7 @@
       "stock": 38,
       "rating": 4.3,
       "reviews": 150,
-      "image": "/src/assets/jeansImg/jeans10.jpg",
+      "image": "/public/images/jeansImg/jeans10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2033,7 +2033,7 @@
       "stock": 38,
       "rating": 4.9,
       "reviews": 160,
-      "image": "/src/assets/co-ord set/co1.jpg",
+      "image": "/public/images/co-ord set/co1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -2061,7 +2061,7 @@
       "stock": 40,
       "rating": 4.3,
       "reviews": 48,
-      "image": "/src/assets/co-ord set/co2.jpg",
+      "image": "/public/images/co-ord set/co2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -2089,7 +2089,7 @@
       "stock": 22,
       "rating": 4.6,
       "reviews": 141,
-      "image": "/src/assets/co-ord set/co3.jpg",
+      "image": "/public/images/co-ord set/co3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2117,7 +2117,7 @@
       "stock": 23,
       "rating": 4.1,
       "reviews": 93,
-      "image": "/src/assets/co-ord set/co4.jpg",
+      "image": "/public/images/co-ord set/co4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2145,7 +2145,7 @@
       "stock": 19,
       "rating": 4.2,
       "reviews": 47,
-      "image": "/src/assets/co-ord set/co5.jpg",
+      "image": "/public/images/co-ord set/co5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2173,7 +2173,7 @@
       "stock": 26,
       "rating": 4.4,
       "reviews": 114,
-      "image": "/src/assets/co-ord set/co6.jpg",
+      "image": "/public/images/co-ord set/co6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -2201,7 +2201,7 @@
       "stock": 6,
       "rating": 4.7,
       "reviews": 203,
-      "image": "/src/assets/co-ord set/co7.jpg",
+      "image": "/public/images/co-ord set/co7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2229,7 +2229,7 @@
       "stock": 24,
       "rating": 4.6,
       "reviews": 226,
-      "image": "/src/assets/co-ord set/co8.jpg",
+      "image": "/public/images/co-ord set/co8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2257,7 +2257,7 @@
       "stock": 19,
       "rating": 4.3,
       "reviews": 77,
-      "image": "/src/assets/co-ord set/co9.jpg",
+      "image": "/public/images/co-ord set/co9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2285,7 +2285,7 @@
       "stock": 30,
       "rating": 4.6,
       "reviews": 223,
-      "image": "/src/assets/co-ord set/co10.jpg",
+      "image": "/public/images/co-ord set/co10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2314,7 +2314,7 @@
       "stock": 30,
       "rating": 4.5,
       "reviews": 177,
-      "image": "/src/assets/palazzo/pala1.jpg",
+      "image": "/public/images/palazzo/pala1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -2343,7 +2343,7 @@
       "stock": 34,
       "rating": 4.0,
       "reviews": 74,
-      "image": "/src/assets/palazzo/pala2.jpg",
+      "image": "/public/images/palazzo/pala2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -2372,7 +2372,7 @@
       "stock": 26,
       "rating": 4.6,
       "reviews": 105,
-      "image": "/src/assets/palazzo/pala3.jpg",
+      "image": "/public/images/palazzo/pala3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2401,7 +2401,7 @@
       "stock": 6,
       "rating": 4.6,
       "reviews": 21,
-      "image": "/src/assets/palazzo/pala4.jpg",
+      "image": "/public/images/palazzo/pala4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2430,7 +2430,7 @@
       "stock": 6,
       "rating": 4.8,
       "reviews": 59,
-      "image": "/src/assets/palazzo/pala5.jpg",
+      "image": "/public/images/palazzo/pala5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2459,7 +2459,7 @@
       "stock": 35,
       "rating": 4.5,
       "reviews": 152,
-      "image": "/src/assets/palazzo/pala6.jpg",
+      "image": "/public/images/palazzo/pala6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -2488,7 +2488,7 @@
       "stock": 15,
       "rating": 4.5,
       "reviews": 199,
-      "image": "/src/assets/palazzo/pala7.jpg",
+      "image": "/public/images/palazzo/pala7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2517,7 +2517,7 @@
       "stock": 6,
       "rating": 4.8,
       "reviews": 155,
-      "image": "/src/assets/palazzo/pala8.jpg",
+      "image": "/public/images/palazzo/pala8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2546,7 +2546,7 @@
       "stock": 20,
       "rating": 3.9,
       "reviews": 205,
-      "image": "/src/assets/palazzo/pala9.jpg",
+      "image": "/public/images/palazzo/pala9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2575,7 +2575,7 @@
       "stock": 27,
       "rating": 4.4,
       "reviews": 177,
-      "image": "/src/assets/palazzo/pala10.jpg",
+      "image": "/public/images/palazzo/pala10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2604,7 +2604,7 @@
       "stock": 5,
       "rating": 4.7,
       "reviews": 218,
-      "image": "/src/assets/jumpsuit/jump1.jpg",
+      "image": "/public/images/jumpsuit/jump1.jpg",
       "isFeatured": true,
       "isNewArrival": true
     },
@@ -2633,7 +2633,7 @@
       "stock": 14,
       "rating": 4.3,
       "reviews": 195,
-      "image": "/src/assets/jumpsuit/jump2.jpg",
+      "image": "/public/images/jumpsuit/jump2.jpg",
       "isFeatured": true,
       "isNewArrival": false
     },
@@ -2662,7 +2662,7 @@
       "stock": 34,
       "rating": 4.3,
       "reviews": 195,
-      "image": "/src/assets/jumpsuit/jump3.jpg",
+      "image": "/public/images/jumpsuit/jump3.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2691,7 +2691,7 @@
       "stock": 22,
       "rating": 4.8,
       "reviews": 70,
-      "image": "/src/assets/jumpsuit/jump4.jpg",
+      "image": "/public/images/jumpsuit/jump4.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2720,7 +2720,7 @@
       "stock": 26,
       "rating": 3.8,
       "reviews": 225,
-      "image": "/src/assets/jumpsuit/jump5.jpg",
+      "image": "/public/images/jumpsuit/jump5.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2749,7 +2749,7 @@
       "stock": 21,
       "rating": 4.2,
       "reviews": 233,
-      "image": "/src/assets/jumpsuit/jump6.jpg",
+      "image": "/public/images/jumpsuit/jump6.jpg",
       "isFeatured": false,
       "isNewArrival": true
     },
@@ -2778,7 +2778,7 @@
       "stock": 17,
       "rating": 3.9,
       "reviews": 192,
-      "image": "/src/assets/jumpsuit/jump7.jpg",
+      "image": "/public/images/jumpsuit/jump7.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2807,7 +2807,7 @@
       "stock": 36,
       "rating": 4.3,
       "reviews": 12,
-      "image": "/src/assets/jumpsuit/jump8.jpg",
+      "image": "/public/images/jumpsuit/jump8.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2836,7 +2836,7 @@
       "stock": 24,
       "rating": 4.5,
       "reviews": 102,
-      "image": "/src/assets/jumpsuit/jump9.jpg",
+      "image": "/public/images/jumpsuit/jump9.jpg",
       "isFeatured": false,
       "isNewArrival": false
     },
@@ -2865,7 +2865,7 @@
       "stock": 40,
       "rating": 4.2,
       "reviews": 187,
-      "image": "/src/assets/jumpsuit/jump10.jpg",
+      "image": "/images/jumpsuit/jump10.jpg",
       "isFeatured": false,
       "isNewArrival": false
     }
@@ -2875,70 +2875,70 @@
       "id": 1,
       "name": "Dresses",
       "slug": "Dress",
-      "image": "/src/assets/dress/dress5.jpg",
+      "image": "/public/images/dress/dress5.jpg",
       "description": "Discover elegant dresses"
     },
     {
       "id": 2,
       "name": "Top",
       "slug": "Top",
-      "image": "/src/assets/topImg/top5.jpg",
+      "image": "/public/images/topImg/top5.jpg",
       "description": "Everyday styles, made special"
     },
     {
       "id": 3,
       "name": "Kurti",
       "slug": "Kurti",
-      "image": "/src/assets/kurtiImg/kurti5.jpg",
+      "image": "/public/images/kurtiImg/kurti5.jpg",
       "description": "Traditional meets modern"
     },
     {
       "id": 4,
       "name": "Saree",
       "slug": "Saree",
-      "image": "/src/assets/sareeImg/saree5.webp",
+      "image": "/public/images/sareeImg/saree5.webp",
       "description": "Celebrate timeless elegance"
     },
     {
       "id": 5,
       "name": "Gown",
       "slug": "Gown",
-      "image": "/src/assets/gownImg/gown5.webp",
+      "image": "/public/images/gownImg/gown5.webp",
       "description": "Style your everyday look"
     },
     {
       "id": 6,
       "name": "Co-ord Set",
       "slug": "Co-ord Set",
-      "image": "/src/assets/co-ord set/co5.jpg",
+      "image": "/public/images/co-ord set/co5.jpg",
       "description": "Perfectly coordinated styles"
     },
     {
       "id": 7,
       "name": "Skirt",
       "slug": "Skirt",
-      "image": "/src/assets/skirtImg/skirt5.jpg",
+      "image": "/public/images/skirtImg/skirt5.jpg",
       "description": "Perfectly coordinated styles"
     },
     {
       "id": 8,
       "name": "Jeans",
       "slug": "Jeans",
-      "image": "/src/assets/jeansImg/jeans5.jpg",
+      "image": "/public/images/jeansImg/jeans5.jpg",
       "description": "Perfectly coordinated styles"
     },
     {
       "id": 9,
       "name": "Palazzo set",
       "slug": "Palazzo set",
-      "image": "/src/assets/palazzo/pala5.jpg",
+      "image": "/public/images/palazzo/pala5.jpg",
       " description": "Perfectly coordinated styles"
     },
     {
       "id": 10,
       "name": "Jumpsuit",
       "slug": "Jumpsuit",
-      "image": "/src/assets/jumpsuit/jump5.jpg",
+      "image": "/public/images/jumpsuit/jump5.jpg",
       "description": "Perfectly coordinated styles"
     }
   ]
