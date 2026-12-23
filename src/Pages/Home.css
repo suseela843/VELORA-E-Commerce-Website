@@ -37,16 +37,12 @@ p{
 }
 @media screen and (max-width:992px){
 .home-img{
-    background-position: right;
-    background-size: cover;
+    background-position: left;
 }
 .content{
     margin-left: 0;
     max-width: 380px;
-}
-}
-@media screen and (max-width:576px) {
-    .content{
-   display: none;
+    font-size: small;
+    margin-top: 5x;
 }
 }
